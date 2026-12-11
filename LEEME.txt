@@ -1,22 +1,13 @@
-GUÍA FAMILIAR DE VARSOVIA V1 - PRIMERA VERSIÓN FUNCIONAL
+GUIA FAMILIAR VARSOVIA V2 - VERSION AMPLIADA DE PRUEBAS
 
-1. Extrae el ZIP.
-2. Sube todos los archivos de esta carpeta a la RAÍZ del repositorio Guia_Varsovia en GitHub, conservando assets/.
-3. Activa GitHub Pages para la rama main y la carpeta / (root).
-4. Comprueba la dirección pública real de Pages antes de grabar el NFC. NO grabes el enlace .git en el NFC.
-5. Abre con conexión una vez y después prueba modo avión.
+Descomprime y sube TODOS los archivos a la raiz del repositorio Guia_Varsovia en GitHub. Sin Python. Conserva las rutas de assets/. Haz copia de V1 antes de reemplazar.
 
-CONTENIDO
-- Portada sorpresa B, con revelación mediante botón y sin fechas visibles del viaje.
-- Home, 15 fichas turísticas, historia, 5 propuestas navideñas, gastronomía, polaco con pronunciación orientativa, mapas externos, favoritos, Quiz de prueba, juego de plataformas de demostración, Aa con 4 tamaños, caché PWA.
-- 20 imágenes ilustrativas WebP generadas. No son fotografías verificadas de los lugares; comprobar fidelidad arquitectónica antes de publicar.
+INCLUYE: pantalla sorpresa, 15 fichas, 11 capitulos de historia, 5 lugares navideños, 16 frases polacas con pronunciacion orientativa, 60 preguntas de Quiz (15 temas con cuatro variantes cada uno), gastronomia, mapas externos, favoritos, cuatro tamaños Aa, juego de plataformas con 7 escenarios de demostracion y progreso, PWA offline, 20 ilustraciones WebP.
 
-PENDIENTES IMPORTANTES
-- Los podcasts y las videoguías de Varsovia aún no existen: aparecen como secciones en preparación, sin falsos enlaces de reproducción.
-- El juego es una demostración corta, NO la versión final de siete niveles ni una adaptación completa del motor de Berlín.
-- Quiz inicial de 15 preguntas, ampliación pendiente.
-- Verificar horarios, precios y ubicación real de los mercados navideños con fuentes oficiales antes de publicar.
-- La PWA y su modo avión requieren prueba real en Android/iPhone.
-- No publicar el repositorio Pages antes de revelar la segunda sorpresa si se necesita mantener secreta: GitHub Pages público no ofrece control de acceso.
+NO INCLUYE TODAVIA: podcasts M4A ni videoguías MP4 reales; sus ocho tarjetas por categoría son propuestas de guion. El videojuego de siete escenarios es una demostracion de mecanicas, NO la version final con los graficos y duracion aprobados en Berlin. El banco de 60 preguntas contiene repeticiones deliberadas de 15 temas: ampliar diversidad antes de la version final.
+
+PRIVACIDAD: no se muestran fechas de viaje ni de regreso. La publicacion de GitHub Pages es publica; no revelar antes de entregar el NFC.
+
+PRUEBAS: abrir en incognito, comprobar las tarjetas, 15 fichas, Quiz, juego, Aa y modo avion. No se han realizado pruebas fisicas en iPhone/Android.
 
 Visual in this file was generated with Microsoft Copilot.
