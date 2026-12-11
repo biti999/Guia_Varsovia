@@ -1,23 +1,23 @@
-# Varsovia Familia Pazos · V2 de pruebas
+# Varsovia V3.1 integrada · versión de pruebas
 
-Descomprimir y subir **todos los archivos y la carpeta assets** a un repositorio independiente de GitHub Pages. No sustituir la guía de Berlín. HTTPS es necesario para PWA.
+Este ZIP reúne los nueve cambios de V3 con las funciones principales de V2: 15 fichas de Qué ver, 60 preguntas de Quiz, categorías de polaco, Navidad, 11 lecturas, Historia, PWA, y juego de 7 capítulos. **No es una copia byte a byte del motor del videojuego de Berlín**: se incluye un minijuego autónomo compatible con controles táctiles y progreso, pero la física y enemigos originales deben recuperarse del ZIP V2 para equivalencia total. Los 60 ítems del Quiz incluyen 40 preguntas de asociación, pendientes de revisión editorial.
 
-## Cambios implementados
-001 Portada con paleta y tipografía de Berlín, imagen de Varsovia, tarjetas e instalación. 002 Quince imágenes originales distintas, fichas con Qué es, por qué, no te pierdas, curiosidad, datos prácticos, grupo, mapas y cerca. 003 Quiz con 60 preguntas, modos 10/25/experto/tema, guardado y sin preguntas familiares. 004 Polaco por nueve categorías. 005 Guía de ocho secciones. 006 Navidad ampliada. 007 Conoce Varsovia con once lecturas y continuación.
+## Cambios 001-009
+- Conoce Varsovia: 11 capítulos ampliados.
+- Comer y beber: 7 imágenes de platos.
+- Historia: 14 apartados extensos.
+- Hotel: 57 Jana Kazimierza, Wola, 01-267 Varsovia, en Mapas.
+- Vuelo: FR1063, 29 diciembre 2026, 09:00, dato facilitado por el usuario sin aeropuertos inferidos.
+- EUR/PLN: referencia actualizable de Frankfurter, caché offline y calculadora en inicio e información práctica.
+- Instalación PWA con botón y guía iOS.
+- Meteorología Open-Meteo con caché.
 
-## Juego
-Se incluye una adaptación del motor de Pazos Adventure suministrado: siete capítulos, cuatro zonas, personaje, controles, enemigos, progresión y assets. Los 10 sprites ausentes se han completado con copias de sprites disponibles como sustitutos temporales; los fondos son imágenes de Varsovia, no los de Berlín. La experiencia visual requiere revisión.
+## Prueba
+Descomprime todo en un repositorio nuevo de GitHub Pages, no sobrescribas Berlín ni una V2 que ya funcione. Accede por HTTPS, visita la app conectado y prueba después en modo avión. Comprueba instalación, clima, cotización, Quiz, mapas y juego. Las APIs externas necesitan red para actualizarse.
 
-## Límites
-- V2 candidata de pruebas, no verificada en móvil real.
-- Los 60 ítems son distintos, pero algunos son preguntas de asociación basadas en fichas, no preguntas de trivia histórica independientes. Revisar calidad del banco antes de publicar como definitiva.
-- No se incluyen podcasts ni videoguías originales de Varsovia.
-- Horarios y precios de monumentos se dejan expresamente como consulta oficial en vez de inventarlos.
-- Imágenes generadas como ilustraciones sintéticas, no fotografías documentales.
-- Se ha comprobado sintaxis JS y estructura de archivos, no el comportamiento en iOS/Android.
-- La PWA precarga imágenes y sprites; comprobar el tamaño disponible del dispositivo.
+## Precaución
+La sección Viaje muestra el día 29 de diciembre. No compartir el enlace antes de revelar el itinerario familiar. Las imágenes son sintéticas y no constituyen fotografías documentales. Precios y horarios de lugares requieren comprobación oficial.
 
-## Fuentes
-https://go2warsaw.pl/en/ · https://go2warsaw.pl/en/christmas-markets-in-warsaw-in-2026/ · https://en.um.warszawa.pl/christmas · https://www.wtp.waw.pl/en/
+Fuentes: https://go2warsaw.pl/en/ · https://frankfurter.dev/ · https://open-meteo.com/en/docs
 
 Visual in this file was generated with Microsoft Copilot.
