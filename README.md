@@ -1,22 +1,14 @@
-# Varsovia V3.1 integrada · versión de pruebas
+# Varsovia V3.2 · candidata de pruebas
 
-Este ZIP reúne los nueve cambios de V3 con las funciones principales de V2: 15 fichas de Qué ver, 60 preguntas de Quiz, categorías de polaco, Navidad, 11 lecturas, Historia, PWA, y juego de 7 capítulos. **No es una copia byte a byte del motor del videojuego de Berlín**: se incluye un minijuego autónomo compatible con controles táctiles y progreso, pero la física y enemigos originales deben recuperarse del ZIP V2 para equivalencia total. Los 60 ítems del Quiz incluyen 40 preguntas de asociación, pendientes de revisión editorial.
+Se incluyen portada, 15 lugares con imágenes, 11 lecturas, 14 apartados de historia, gastronomía con 7 imágenes, Guía de 8 secciones, transporte, emergencias, Navidad, polaco, 60 preguntas de Quiz sin sorpresas familiares, favoritos, mapas, hotel, vuelo, conversor EUR/PLN, meteorología, instalación PWA y ocho fichas de podcasts y ocho de videoguías.
 
-## Cambios 001-009
-- Conoce Varsovia: 11 capítulos ampliados.
-- Comer y beber: 7 imágenes de platos.
-- Historia: 14 apartados extensos.
-- Hotel: 57 Jana Kazimierza, Wola, 01-267 Varsovia, en Mapas.
-- Vuelo: FR1063, 29 diciembre 2026, 09:00, dato facilitado por el usuario sin aeropuertos inferidos.
-- EUR/PLN: referencia actualizable de Frankfurter, caché offline y calculadora en inicio e información práctica.
-- Instalación PWA con botón y guía iOS.
-- Meteorología Open-Meteo con caché.
+**Limitaciones importantes:** no se incluyen los 16 archivos multimedia reales de Varsovia; los reproductores y la descarga individual solo funcionarán tras añadirlos. El videojuego es una versión simplificada de siete capítulos, no el motor final de Berlín. Algunas preguntas del Quiz son de asociación y requieren revisión. La tipografía y estructura se inspiran en Berlín, pero la equivalencia visual exacta no está validada. No se han realizado pruebas completas en navegador móvil.
 
-## Prueba
-Descomprime todo en un repositorio nuevo de GitHub Pages, no sobrescribas Berlín ni una V2 que ya funcione. Accede por HTTPS, visita la app conectado y prueba después en modo avión. Comprueba instalación, clima, cotización, Quiz, mapas y juego. Las APIs externas necesitan red para actualizarse.
+Los archivos de media se incorporan como media/audio/audio_01.m4a...audio_08.m4a y media/video/video_01.mp4...video_08.mp4.
 
-## Precaución
-La sección Viaje muestra el día 29 de diciembre. No compartir el enlace antes de revelar el itinerario familiar. Las imágenes son sintéticas y no constituyen fotografías documentales. Precios y horarios de lugares requieren comprobación oficial.
+Publicar en repositorio de prueba independiente de Berlín. Acceder por HTTPS, abrir conectado y probar offline. El cambio y el tiempo necesitan red para actualizarse y guardan último dato disponible.
+
+**Privacidad:** la sección Viaje muestra el 29 de diciembre de 2026 y el alojamiento; no compartir antes de revelar el itinerario.
 
 Fuentes: https://go2warsaw.pl/en/ · https://frankfurter.dev/ · https://open-meteo.com/en/docs
 
