@@ -1,0 +1,19 @@
+GUÍA FAMILIAR VARSOVIA V3 - REPARACIÓN DE NAVEGACIÓN
+
+CORRECCIÓN
+- Delegación de clics para TODAS las tarjetas de Home y la navegación inferior, aunque se redibujen.
+- Navegación Atrás que detiene el bucle del juego.
+- Arranque que respeta la ruta en el hash.
+- Service Worker con caché nueva y navegación network-first, para evitar que una versión antigua siga sirviéndose tras publicar.
+
+PUBLICACIÓN
+1. Conserva copia del ZIP anterior.
+2. Descomprime y sube TODOS los archivos a la raíz de Guia_Varsovia.
+3. Comprueba GitHub Actions en verde.
+4. Abre en incógnito y prueba: Inicio > Historia > Atrás > Qué ver > Ficha > Atrás > Quiz > Inicio.
+5. Repite en móvil y modo avión tras una carga online.
+6. No borres datos de la PWA de entrada.
+
+LÍMITES: sintaxis validada, no prueba real de navegador ni móvil. Podcasts/videoguías son guiones, no multimedia real; juego sigue siendo prototipo.
+
+Visual in this file was generated with Microsoft Copilot.

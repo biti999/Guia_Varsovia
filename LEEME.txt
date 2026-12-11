@@ -1,13 +1,11 @@
-GUIA FAMILIAR VARSOVIA V2 - VERSION AMPLIADA DE PRUEBAS
+GUÍA FAMILIAR DE VARSOVIA V3 - ENTREGA DE PRUEBAS
 
-Descomprime y sube TODOS los archivos a la raiz del repositorio Guia_Varsovia en GitHub. Sin Python. Conserva las rutas de assets/. Haz copia de V1 antes de reemplazar.
+Sube el contenido de este ZIP a la raíz de Guia_Varsovia en GitHub. Conserva assets/. Haz copia de V2. No afecta a la guía de Berlín.
 
-INCLUYE: pantalla sorpresa, 15 fichas, 11 capitulos de historia, 5 lugares navideños, 16 frases polacas con pronunciacion orientativa, 60 preguntas de Quiz (15 temas con cuatro variantes cada uno), gastronomia, mapas externos, favoritos, cuatro tamaños Aa, juego de plataformas con 7 escenarios de demostracion y progreso, PWA offline, 20 ilustraciones WebP.
+INCLUYE: pantalla sorpresa, 15 lugares, 11 capítulos de historia, gastronomía, Navidad, mapas, polaco útil, 60 preguntas únicas (algunas comparten temática), ocho guiones de podcast y ocho escaletas de videoguía accesibles offline, siete escenarios jugables de plataformas de demostración, favoritos, cuatro tamaños de letra y PWA con recursos precargados.
 
-NO INCLUYE TODAVIA: podcasts M4A ni videoguías MP4 reales; sus ocho tarjetas por categoría son propuestas de guion. El videojuego de siete escenarios es una demostracion de mecanicas, NO la version final con los graficos y duracion aprobados en Berlin. El banco de 60 preguntas contiene repeticiones deliberadas de 15 temas: ampliar diversidad antes de la version final.
+PENDIENTES: grabar ocho M4A y ocho MP4 reales; no se ofrecen falsas descargas. El videojuego todavía no reproduce el motor aprobado de Berlín, sus 7 escenarios son de prueba y no una campaña larga. Revisar fidelidad de las ilustraciones generadas, programación navideña y pruebas reales de móvil/offline.
 
-PRIVACIDAD: no se muestran fechas de viaje ni de regreso. La publicacion de GitHub Pages es publica; no revelar antes de entregar el NFC.
-
-PRUEBAS: abrir en incognito, comprobar las tarjetas, 15 fichas, Quiz, juego, Aa y modo avion. No se han realizado pruebas fisicas en iPhone/Android.
+PRIVACIDAD: no se muestran fechas ni información del regreso. Un GitHub Pages público puede descubrirse antes de entregar el NFC.
 
 Visual in this file was generated with Microsoft Copilot.

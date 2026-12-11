@@ -1,0 +1,16 @@
+PRUEBAS RECOMENDADAS - VARSOVIA V3
+
+1. Copia de seguridad de la V2.
+2. Subir todos los archivos de V3 y assets/ a la raíz de Guia_Varsovia.
+3. Comprobar despliegue verde y abrir en incógnito.
+4. Revelación: pantalla de sorpresa y botón de entrada.
+5. Navegar las 15 fichas y guardar un favorito.
+6. Probar Aa en Normal, Grande, Muy grande y XXL.
+7. Probar 10 y 25 preguntas del Quiz y comprobar récord.
+8. Leer los ocho borradores de podcast y las ocho escaletas de vídeo. No son archivos de audio ni vídeo.
+9. Probar los siete escenarios cortos del juego y el guardado.
+10. Cargar con Wi-Fi, cerrar y volver a abrir en modo avión.
+11. Comprobar que no se revelan fechas reservadas ni el regreso.
+12. Comprobar que la guía de Berlín no ha cambiado.
+
+Visual in this file was generated with Microsoft Copilot.
