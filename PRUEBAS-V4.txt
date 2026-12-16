@@ -1,0 +1,15 @@
+LISTA DE PRUEBAS V4
+1. Portada y diez+ tarjetas, sin botón flotante.
+2. Entrar en Guía, Conoce Varsovia, Historia, Navidad, Gastronomía, Polaco, Mapas, Qué ver.
+3. Comprobar 15 fichas y enlaces.
+4. Probar Quiz de 10 y 25 preguntas y récord.
+5. Probar Aa: Normal, Grande, Muy grande, XXL sin números.
+6. Abrir Podcast 01 y Videoguía 01 y reproducir online.
+7. Guardar offline un audio y un vídeo, comprobar reproductor local preparado.
+8. Cerrar la guía, activar modo avión y reproducir ambos.
+9. Abrir el juego desde su tarjeta, probar los 7 capítulos y progreso.
+10. Comprobar datos de viaje y regreso, ahora autorizados.
+11. Comprobar que se conservan favoritos, Quiz y preferencias tras actualizar.
+12. Comprobar que la guía de Berlín no ha cambiado.
+
+No se ha ejecutado una prueba física en Android/iPhone. Las ilustraciones deben revisarse antes de compartir con la familia.
