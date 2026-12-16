@@ -1,11 +1,11 @@
-GUÍA FAMILIAR DE VARSOVIA V3 - ENTREGA DE PRUEBAS
+VARSOVIA V4 - CANDIDATA DE PRUEBAS, NO SUSTITUYE LA VERSIÓN ACTUAL
 
-Sube el contenido de este ZIP a la raíz de Guia_Varsovia en GitHub. Conserva assets/. Haz copia de V2. No afecta a la guía de Berlín.
+Este ZIP contiene una guía autónoma nueva y el reproductor de los 16 archivos ya publicados en media/. No contiene ni modifica los M4A/MP4. Los enlaces esperados son media/audio/audio_01.m4a a audio_08.m4a y media/video/video_01.mp4 a video_08.mp4.
 
-INCLUYE: pantalla sorpresa, 15 lugares, 11 capítulos de historia, gastronomía, Navidad, mapas, polaco útil, 60 preguntas únicas (algunas comparten temática), ocho guiones de podcast y ocho escaletas de videoguía accesibles offline, siete escenarios jugables de plataformas de demostración, favoritos, cuatro tamaños de letra y PWA con recursos precargados.
+IMPORTANTE: no es una actualización sin pérdidas de la V3. Se ha reconstruido una base funcional porque los ZIP históricos no estaban disponibles para abrirlos. Tiene menos contenido turístico y el videojuego de siete niveles no está integrado. NO subir encima de la guía actual.
 
-PENDIENTES: grabar ocho M4A y ocho MP4 reales; no se ofrecen falsas descargas. El videojuego todavía no reproduce el motor aprobado de Berlín, sus 7 escenarios son de prueba y no una campaña larga. Revisar fidelidad de las ilustraciones generadas, programación navideña y pruebas reales de móvil/offline.
+Para probar sin riesgo: crear una carpeta nueva v4-pruebas/ en el repositorio, subir los archivos de este ZIP y probar allí. Como los archivos media/ están en la raíz, en una subcarpeta habría que adaptar las rutas o probar desde una rama separada con media/ existente.
 
-PRIVACIDAD: no se muestran fechas ni información del regreso. Un GitHub Pages público puede descubrirse antes de entregar el NFC.
+Incluye: revelación, menú, 15 fichas resumidas, historia resumida, polaco, gastronomía, Navidad, mapas, Quiz de 10 preguntas, ocho reproductores de audio y ocho de vídeo con guardado offline local, PWA. Pendiente: juego definitivo, contenidos completos, portadas y pruebas de móvil.
 
-Visual in this file was generated with Microsoft Copilot.
+No muestra fechas de regreso ni duración del viaje.
