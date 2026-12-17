@@ -1,11 +1,13 @@
-VARSOVIA V4 - CANDIDATA DE PRUEBAS, NO SUSTITUYE LA VERSIÓN ACTUAL
+PAZOS ADVENTURE VARSOVIA - CORRECCION DE PRUEBAS
 
-Este ZIP contiene una guía autónoma nueva y el reproductor de los 16 archivos ya publicados en media/. No contiene ni modifica los M4A/MP4. Los enlaces esperados son media/audio/audio_01.m4a a audio_08.m4a y media/video/video_01.mp4 a video_08.mp4.
+Corregido en esta edición:
+1. Personaje siempre dibujado, incluso tras recibir daño; escudo visible durante invulnerabilidad.
+2. Plataformas con gradiente de metal, bordes claros, travesaños y contorno amarillo.
+3. Diseño horizontal adaptable y botón de pantalla completa, con controles superpuestos al juego para ganar espacio.
+4. Siete escenarios panorámicos de Varsovia, maletas, zachos y checkpoints.
 
-IMPORTANTE: no es una actualización sin pérdidas de la V3. Se ha reconstruido una base funcional porque los ZIP históricos no estaban disponibles para abrirlos. Tiene menos contenido turístico y el videojuego de siete niveles no está integrado. NO subir encima de la guía actual.
+INSTALACION: haz copia de los tres archivos actuales game.html, game.js, game-style.css. Sustituye solo esos tres y sube assets/game-scene.png a la carpeta assets/ existente. No borres multimedia ni otras carpetas. Actualiza la precarga de service-worker.js para incluir assets/game-scene.png y cambia su versión de caché. No borres las descargas de audio/video.
 
-Para probar sin riesgo: crear una carpeta nueva v4-pruebas/ en el repositorio, subir los archivos de este ZIP y probar allí. Como los archivos media/ están en la raíz, en una subcarpeta habría que adaptar las rutas o probar desde una rama separada con media/ existente.
+LIMITACIONES: este es un módulo del juego independiente, no una actualización completa de la guía. La API Fullscreen depende del navegador y no fuerza el giro físico del teléfono. Los siete niveles siguen el mismo diseño de plataformas, con fondos distintos. El progreso usa la nueva clave warsaw-game-fix, así que puede no recuperar el progreso de la edición anterior. No se ha probado en el dispositivo del usuario.
 
-Incluye: revelación, menú, 15 fichas resumidas, historia resumida, polaco, gastronomía, Navidad, mapas, Quiz de 10 preguntas, ocho reproductores de audio y ocho de vídeo con guardado offline local, PWA. Pendiente: juego definitivo, contenidos completos, portadas y pruebas de móvil.
-
-No muestra fechas de regreso ni duración del viaje.
+Visual in this file was generated with Microsoft Copilot.
