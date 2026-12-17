@@ -1,0 +1,11 @@
+VARSOVIA V5 RC1 - PAQUETE DE ACTUALIZACION PARCIAL, NO REPOSITORIO COMPLETO
+
+1. Conservar copia del repositorio actual.
+2. Subir index.html y varsovia-revelacion.js a la raiz de Guia_Varsovia.
+3. Subir la carpeta pazos-adventure/ completa, manteniendo el resto de carpetas existentes.
+4. NO borrar ni sustituir app.js, data.js, styles.css, media-varsovia.js, manifest.webmanifest, ni media/audio y media/video. Estos archivos NO estan incluidos.
+5. Actualizar service-worker.js de la GUIA PRINCIPAL para incluir varsovia-revelacion.js y versionar la cache sin borrar la multimedia guardada.
+6. Probar portada sorpresa, todas las secciones, multimedia offline y los siete niveles del juego.
+
+ATENCION: este paquete no puede considerarse una V5 RC1 autocontenida. La guia depende de archivos de la V4 ya publicada. El motor del juego tiene sintaxis validada pero no se ha comprobado interactivamente en movil.
+Visual in this file was generated with Microsoft Copilot.
