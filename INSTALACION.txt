@@ -1,0 +1,11 @@
+PAZOS ADVENTURE IN WARSAW - EDICION MEJORADA PARA PRUEBAS
+
+Esta entrega sustituye UNICAMENTE los archivos game.html, game.js, game-style.css y agrega assets/level-1.webp ... level-7.webp. No incluye ni modifica index.html, app.js, data.js, service-worker.js, audio, video ni el Quiz.
+
+MEJORAS: siete fondos distintos de Varsovia, desplazamiento lateral, salto con gravedad, plataformas contrastadas, maletas normales y especiales, tres comportamientos de zachos, particulas, checkpoints, tres vidas, progreso local, controles tactiles XXL, teclado, pausa, selfie opcional y modo accesible.
+
+ANTES DE PUBLICAR: guarda copia de game.html, game.js y game-style.css actuales. Sube estos archivos y las siete imagenes en assets/. Actualiza la precarga del Service Worker para incluir las siete imagenes y nueva version de los tres archivos. No borres ni limpies la cache de multimedia.
+
+LIMITACIONES: Esta es una reconstruccion nueva del juego, no una modificacion del motor aprobado de Berlin, que no estuvo accesible en este entorno. El boton de sonido es un conmutador visual, sin audio implementado. La selfie se muestra recortada en el personaje, no elimina automaticamente el fondo. La experiencia de juego y la cache offline necesitan pruebas reales en movil. No se ha modificado la guia completa.
+
+Visual in this file was generated with Microsoft Copilot.
