@@ -1,0 +1,8 @@
+INTEGRACION EN LA GUIA PRINCIPAL DE VARSOVIA
+
+Sube varsovia-revelacion.js a la raiz de Guia_Varsovia. En el index.html DE VARSOVIA (no el de Berlin ni el de pazos-adventure), justo antes de </body>, anade:
+<script src="varsovia-revelacion.js"></script>
+
+Actualiza el Service Worker de Varsovia para precargar el script y versionar la cache sin borrar las descargas multimedia. La pantalla aparece una vez por sesion. No sustituir index.html con archivos de Berlin.
+
+Este paquete no incluye index.html de Varsovia, por lo que la integracion directa no esta realizada.
