@@ -1,0 +1,13 @@
+VARSOVIA V5 RC2 - ACTUALIZACION DE RAIZ Y PAZOS ADVENTURE
+
+IMPORTANTE: el paquete es incremental. No contiene app.js, data.js, styles.css, media-varsovia.js ni los 16 archivos multimedia. Conservarlos del repositorio funcional.
+
+1. Copia de seguridad de Guia_Varsovia.
+2. Sustituir index.html de la RAIZ y varsovia-revelacion.js.
+3. Sustituir la carpeta pazos-adventure/ completa.
+4. NO borrar media/, assets/ de la raiz, ni archivos existentes no incluidos.
+5. Actualizar la version del service-worker.js DE LA RAIZ y precargar varsovia-revelacion.js sin eliminar la cache de los M4A/MP4.
+6. Probar en incognito: revelacion y entrar, menu de la guia, juego siete capitulos, selfie, horizontal, offline y descargas multimedia.
+
+La pantalla sorpresa se muestra una vez por sesion. El juego mantiene el motor recibido, con sprites originales y seis recreados y siete fondos propios. Las pruebas de navegador y NFC no estan verificadas.
+Visual in this file was generated with Microsoft Copilot.
