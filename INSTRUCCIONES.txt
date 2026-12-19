@@ -1,8 +1,1 @@
-INTEGRACION EN LA GUIA PRINCIPAL DE VARSOVIA
-
-Sube varsovia-revelacion.js a la raiz de Guia_Varsovia. En el index.html DE VARSOVIA (no el de Berlin ni el de pazos-adventure), justo antes de </body>, anade:
-<script src="varsovia-revelacion.js"></script>
-
-Actualiza el Service Worker de Varsovia para precargar el script y versionar la cache sin borrar las descargas multimedia. La pantalla aparece una vez por sesion. No sustituir index.html con archivos de Berlin.
-
-Este paquete no incluye index.html de Varsovia, por lo que la integracion directa no esta realizada.
+V5 RC2: subir index.html y varsovia-revelacion.js a la raiz, y los archivos de pazos-adventure/ a esa carpeta. No borrar ni sustituir app.js, data.js, styles.css, media-varsovia.js, media/, ni assets/ de la guia. Actualizar la cache del Service Worker de la raiz para cargar varsovia-revelacion.js. La sorpresa ahora usa localStorage. Se ha reforzado el manejador de seleccion de nivel y la lectura de progreso, pero la prueba real en movil sigue pendiente. Visual in this file was generated with Microsoft Copilot.
